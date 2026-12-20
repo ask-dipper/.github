@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Agentic analytics for small D2C brands.</strong><br>
+<p align="center"><strong>Agentic analytics for D2C brands.</strong><br>
 Ask your data questions, build dashboards and run your data stack from chat.</p>
 
 | Repository | What it does |
